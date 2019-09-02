@@ -12,7 +12,7 @@ Contents
 
 3.1. [Fop Expression Builder Filter](https://github.com/arslanaybars/Fop/wiki/3.1.-Fop-Expression-Builder-Filter)
 
-3.2. [Fop Expression Builder Order (Sorting)](https://github.com/arslanaybars/Fop/wiki/3.2.-Fop-Expression-Builder-Order-(Sorting))
+3.2. [Fop Expression Builder Order ( Sorting )](https://github.com/arslanaybars/Fop/wiki/3.2.-Fop-Expression-Builder-Order-(Sorting))
 
 3.3. [Fop Expression Builder Page ( Paging )](https://github.com/arslanaybars/Fop/wiki/3.3.-Fop-Expression-Builder-Page)
 
