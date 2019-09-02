@@ -17,7 +17,10 @@ e-mail: arslanaybars@gmail.com
 * [FAQ](https://github.com/arslanaybars/Fop/wiki/FAQ) wiki page
 * Post your questions on [github issues](https://github.com/arslanaybars/Fop/issues)
 
-Contents
+
+***
+
+## Contents
 
 1. [Home](https://github.com/arslanaybars/Fop/wiki)
 2. [How to use Fop ?](https://github.com/arslanaybars/Fop/wiki/2.-How-to-use-Fop%3F)
