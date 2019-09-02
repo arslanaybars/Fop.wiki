@@ -13,4 +13,4 @@ See [Releases](https://github.com/arslanaybars/Fop/releases)
 If you need help don't hesitate to contact me
 e-mail: arslanaybars@gmail.com
 * [FAQ](https://github.com/arslanaybars/Fop/wiki/FAQ) wiki page
-* Post your questions on [github issues](https://github.com/davideicardi/DynamicExpresso/issues)
+* Post your questions on [github issues](https://github.com/arslanaybars/Fop/issues)
